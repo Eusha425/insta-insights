@@ -2,7 +2,7 @@
   <img src="assets/insta_insights_gradient.png" width="750px" alt="Insta Insights" />
 </p>
 
-Keeping a track of instagram followers and following can be tricky, ***insta insights*** is an open source comprehensive tool for analysing your Instagram follower relationships. Discover who follows you back, who doesn't, and track changes over time with detailed visualisations and reports locally with no sign in required. 
+
 
 <p align="">
   <!-- Tech stack -->
@@ -18,6 +18,8 @@ Keeping a track of instagram followers and following can be tricky, ***insta ins
   <!-- <img src="https://img.shields.io/github/stars/Eusha425/insta-insights?style=for-the-badge" /> -->
   <!-- <img src="https://img.shields.io/github/issues/Eusha425/insta-insights?style=for-the-badge" /> -->
 </p>
+
+Keeping a track of instagram followers and following can be tricky, ***insta insights*** is an open source comprehensive tool for analysing your Instagram follower relationships. Discover who follows you back, who doesn't, and track changes over time with detailed visualisations and reports locally with no sign in required. 
 
 ## Table of Contents
 - [Features](#features)
