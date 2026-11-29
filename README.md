@@ -58,7 +58,7 @@ Keeping a track of instagram followers and following can be tricky, ***insta ins
 
 ### Prerequisites
 - Python 3.11 or higher
-- Your Instagram data export (see [Getting Your Data](#-getting-your-instagram-data) below)
+- Your Instagram data export (see [Getting Your Data](#getting-your-instagram-data) below)
 
 ### Installation
 
